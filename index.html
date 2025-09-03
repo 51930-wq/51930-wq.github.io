@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โปรแกรมแก้คำพิมพ์ผิด | Thai-Eng Typo Corrector</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="theme-switcher">
+        <span class="material-icons theme-icon">light_mode</span>
+    </div>
+
+    <main class="converter-container">
+        <header class="app-header">
+            <div class="logo">
+                <span class="material-icons logo-icon">translate</span>
+            </div>
+            <h1>เครื่องมือแก้คำพิมพ์ผิด</h1>
+            <p>สลับภาษาไทย-อังกฤษที่พิมพ์ผิดโดยอัตโนมัติ</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="text-input" placeholder="ป้อนคำที่พิมพ์ผิดที่นี่..." autocomplete="off">
+                <button id="clear-button" class="icon-button" title="ล้างข้อความ">
+                    <span class="material-icons">close</span>
+                </button>
+            </div>
+            <button id="correct-button">
+                <span class="material-icons">sparkles</span>
+                แก้ไข
+            </button>
+        </div>
+
+        <div class="output-wrapper">
+            <div id="output-area" class="output-area">
+                <span class="placeholder">ผลลัพธ์จะแสดงที่นี่...</span>
+            </div>
+            <button id="copy-button" class="icon-button" title="คัดลอกผลลัพธ์">
+                <span class="material-icons">content_copy</span>
+            </button>
+        </div>
+    </main>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
